@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #172033;
+      background: #f4f7fb;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px 7%;
+      background: #ffffff;
+      border-bottom: 1px solid #e7ebf2;
+    }
+    .logo { font-size: 1.25rem; font-weight: 700; color: #2563eb; }
+    nav { display: flex; gap: 24px; }
+    nav a {
+      color: #536078;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: #2563eb; }
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 90px 24px 70px;
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      padding: 7px 13px;
+      margin-bottom: 22px;
+      border-radius: 999px;
+      color: #1d4ed8;
+      background: #e8efff;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    h1 {
+      max-width: 760px;
+      margin: 0 auto 18px;
+      font-size: clamp(2.3rem, 6vw, 4.2rem);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+    }
+    .hero p {
+      max-width: 590px;
+      margin: 0 auto 30px;
+      color: #647087;
+      font-size: 1.08rem;
+      line-height: 1.7;
+    }
+    .button {
+      display: inline-block;
+      padding: 13px 23px;
+      border-radius: 9px;
+      background: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background .2s, transform .2s;
+    }
+    .button:hover { background: #1d4ed8; transform: translateY(-2px); }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1050px;
+      margin: 0 auto;
+      padding: 0 24px 75px;
+    }
+    .card {
+      padding: 27px;
+      background: #fff;
+      border: 1px solid #e8edf5;
+      border-radius: 15px;
+      box-shadow: 0 8px 24px rgba(25, 45, 85, .04);
+    }
+    .icon {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      margin-bottom: 17px;
+      border-radius: 11px;
+      color: #2563eb;
+      background: #edf3ff;
+      font-size: 1.2rem;
+    }
+    .card h2 { margin-bottom: 9px; font-size: 1.08rem; }
+    .card p { color: #6b7589; font-size: .94rem; line-height: 1.6; }
+    footer {
+      padding: 22px;
+      text-align: center;
+      color: #8a94a6;
+      border-top: 1px solid #e7ebf2;
+      font-size: .88rem;
+    }
+    @media (max-width: 700px) {
+      header { padding: 18px 6%; }
+      nav { gap: 13px; }
+      nav a { font-size: .85rem; }
+      .hero { padding-top: 68px; }
+      .features { grid-template-columns: 1fr; max-width: 480px; }
+    }
+    @media (max-width: 420px) {
+      nav { gap: 9px; }
+      nav a { font-size: .78rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">MyWebsite</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <span class="tag">WELCOME</span>
+      <h1>A simple place to get started.</h1>
+      <p>
+        Welcome to your new website. Use this space to introduce your project,
+        share what you do, and guide visitors to the next step.
+      </p>
+      <a class="button" href="#features">Explore More</a>
+    </section>
+
+    <section class="features" id="features" aria-label="Website features">
+      <article class="card">
+        <div class="icon" aria-hidden="true">✦</div>
+        <h2>Simple Design</h2>
+        <p>A clean layout that keeps your content clear and easy to explore.</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">⚡</div>
+        <h2>Easy to Customize</h2>
+        <p>Change the text, colors, and sections to match your own project.</p>
+      </article>
+      <article class="card" id="about">
+        <div class="icon" aria-hidden="true">✓</div>
+        <h2>Responsive Layout</h2>
+        <p>Designed to look good on desktops, tablets, and mobile screens.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>© 2026 MyWebsite. All rights reserved.</footer>
+</body>
+</html>
